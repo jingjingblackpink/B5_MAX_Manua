@@ -3,7 +3,7 @@ import qrcode
 from qrcode.constants import ERROR_CORRECT_H
 from qrcode.image.styles.moduledrawers import RoundedModuleDrawer
 
-URL = "https://jingjingblackpink.github.io/B5_MAX_Manual/"
+URL = "https://jingjingblackpink.github.io/B5_MAX_Manua/"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "爱津二维码_首页.png")
 
 qr = qrcode.QRCode(

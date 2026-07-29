@@ -20,4 +20,4 @@ for r in results:
     print(f"解码成功!")
     print(f"类型: {r.type}")
     print(f"内容: {url}")
-    print(f"校验: {'通过 ✓' if url == 'https://jingjingblackpink.github.io/B5_MAX_Manual/' else '不匹配 ✗'}")
+    print(f"校验: {'通过 ✓' if url == 'https://jingjingblackpink.github.io/B5_MAX_Manua/' else '不匹配 ✗'}")
